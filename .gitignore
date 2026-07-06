@@ -1,0 +1,54 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Builds
+dist/
+build/
+frontend/dist/
+backend/dist/
+
+# Entorno (NUNCA commitear secretos)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+deploy/.env
+
+# Prisma
+backend/prisma/*.db
+
+# Archivos subidos en desarrollo (se ignoran salvo el contenido del diccionario,
+# que forma parte del seed de la app y debe versionarse)
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/dictionary
+
+# Material de migración de la APK antigua (no forma parte de la app)
+/legacy/
+/EmberApp/
+*.apk
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Editores / SO
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Credenciales de Google (clave de Service Account)
+**/google-service-account*.json
+secrets/
+
+# Coverage / test
+coverage/
+
+# Caché incremental de TypeScript (se regenera en dist/)
+tsconfig.build.tsbuildinfo

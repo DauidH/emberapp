@@ -1,0 +1,2 @@
+-- Script reservado para futuros ajustes de permisos en primer arranque.
+-- Las migraciones de Prisma usan SHADOW_DATABASE_URL (root) en desarrollo.

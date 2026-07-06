@@ -1,0 +1,39 @@
+# ==========================================================================
+# EmberApp · docker-compose para desarrollo local
+# Levanta MariaDB (y opcionalmente backend/frontend). Para producción,
+# Coolify gestiona el despliegue a partir de los Dockerfiles de cada app.
+# ==========================================================================
+services:
+  db:
+    image: mariadb:11
+    container_name: emberapp-db
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${MARIADB_DATABASE:-emberapp}
+      MARIADB_USER: ${MARIADB_USER:-emberapp}
+      MARIADB_PASSWORD: ${MARIADB_PASSWORD:-emberapp}
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD:-change-me-root}
+    ports:
+      - "3308:3306"
+    volumes:
+      - emberapp_db_data:/var/lib/mysql
+      - ./mariadb/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # adminer: UI web ligera para inspeccionar la base de datos en desarrollo.
+  adminer:
+    image: adminer:latest
+    container_name: emberapp-adminer
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  emberapp_db_data:

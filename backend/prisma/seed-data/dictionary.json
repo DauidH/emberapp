@@ -1,0 +1,3414 @@
+{
+  "generatedAt": "2026-06-27T04:36:31.446Z",
+  "source": "EmberApp v2.0.1.apk",
+  "categories": [
+    {
+      "key": "alfabeto",
+      "name": "Alfabeto ẼBẼRÃ CHAMÍ",
+      "nameEmb": "Ẽbẽrã beɗea",
+      "description": "Abecedario emberá chamí con pronunciación en emberá y español.",
+      "sortOrder": 0
+    },
+    {
+      "key": "animales",
+      "name": "Animales",
+      "nameEmb": null,
+      "description": null,
+      "sortOrder": 1
+    },
+    {
+      "key": "familia",
+      "name": "Miembros de la familia",
+      "nameEmb": null,
+      "description": null,
+      "sortOrder": 2
+    },
+    {
+      "key": "colores",
+      "name": "Colores",
+      "nameEmb": null,
+      "description": null,
+      "sortOrder": 3
+    },
+    {
+      "key": "numeros",
+      "name": "Números",
+      "nameEmb": null,
+      "description": null,
+      "sortOrder": 4
+    },
+    {
+      "key": "naturaleza",
+      "name": "Elementos de la naturaleza",
+      "nameEmb": null,
+      "description": null,
+      "sortOrder": 5
+    },
+    {
+      "key": "objetos",
+      "name": "Objetos o cosas",
+      "nameEmb": null,
+      "description": null,
+      "sortOrder": 6
+    }
+  ],
+  "words": [
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Excremento",
+      "textEmb": "a",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_aexcrementoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_aexcrementoem.mp3",
+      "image": null,
+      "sortOrder": 0
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "akaihay_de_dolor",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_akaihay_de_dolores.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_akaihay_de_dolorem.mp3",
+      "image": null,
+      "sortOrder": 1
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "aksegallinazo",
+      "audioEs": null,
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_aksegallinazoem.mp3",
+      "image": null,
+      "sortOrder": 2
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "aksgallinazo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_aksgallinazoes.mp3",
+      "audioEmb": null,
+      "image": null,
+      "sortOrder": 3
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "aniisanar_herida",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_aniisanar_heridaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_aniisanar_heridaem.mp3",
+      "image": null,
+      "sortOrder": 4
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "apvomito",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_apvomitoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_apvomitoem.mp3",
+      "image": null,
+      "sortOrder": 5
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Ardilla",
+      "textEmb": "arkita",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_arkitaardillaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_arkitaardillaem.mp3",
+      "image": null,
+      "sortOrder": 6
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Canoa",
+      "textEmb": "arra",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_rr_arracanoaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_rr_arracanoaem.mp3",
+      "image": null,
+      "sortOrder": 7
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Amargo",
+      "textEmb": "asia",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_asiaamargoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_asiaamargoem.mp3",
+      "image": null,
+      "sortOrder": 8
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Cargar",
+      "textEmb": "ataui",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_atauicargares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_atauicargarem.mp3",
+      "image": null,
+      "sortOrder": 9
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "aurremas",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_rr_aurremases.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_rr_aurremasem.mp3",
+      "image": null,
+      "sortOrder": 10
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "awerasenorita",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_awerasenoritaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_awerasenoritaem.mp3",
+      "image": null,
+      "sortOrder": 11
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Diferente",
+      "textEmb": "aya",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ayadiferentees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ayadiferenteem.mp3",
+      "image": null,
+      "sortOrder": 12
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ayurenuera",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_ayurenueraes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_ayurenueraem.mp3",
+      "image": null,
+      "sortOrder": 13
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Caldo",
+      "textEmb": "ba",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bacaldoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bacaldoem.mp3",
+      "image": null,
+      "sortOrder": 14
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Rayo",
+      "textEmb": "baa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_baarayoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_baarayoem.mp3",
+      "image": null,
+      "sortOrder": 15
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Quemar",
+      "textEmb": "baai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_baaiquemares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_baaiquemarem.mp3",
+      "image": null,
+      "sortOrder": 16
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bajacielo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bajacieloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bajacieloem.mp3",
+      "image": null,
+      "sortOrder": 17
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Piernas",
+      "textEmb": "bakara",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bakarapiernases.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bakarapiernasem.mp3",
+      "image": null,
+      "sortOrder": 18
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bakuruarbol",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bakuruarboles.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bakuruarbolem.mp3",
+      "image": null,
+      "sortOrder": 19
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "banarekuiyuma",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_banarekuiyumaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_banarekuiyumaem.mp3",
+      "image": null,
+      "sortOrder": 20
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "banavarios",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_banavarioses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_banavariosem.mp3",
+      "image": null,
+      "sortOrder": 21
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "baniaagua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_baniaaguaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_baniaaguaem.mp3",
+      "image": null,
+      "sortOrder": 22
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Rana",
+      "textEmb": "baso",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_basoranaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_basoranaem.mp3",
+      "image": null,
+      "sortOrder": 23
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Tirar",
+      "textEmb": "batai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bataitirares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bataitirarem.mp3",
+      "image": null,
+      "sortOrder": 24
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bauraespinillas",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bauraespinillases.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bauraespinillasem.mp3",
+      "image": null,
+      "sortOrder": 25
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Matar",
+      "textEmb": "beai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_beaimatares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_beaimatarem.mp3",
+      "image": null,
+      "sortOrder": 26
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Pez pescado",
+      "textEmb": "beda",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bedapezpescadoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bedapezpescadoem.mp3",
+      "image": null,
+      "sortOrder": 27
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "beeinfeccion",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_beeinfecciones.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_beeinfeccionem.mp3",
+      "image": null,
+      "sortOrder": 28
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Quedar",
+      "textEmb": "bei",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_beiquedares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_beiquedarem.mp3",
+      "image": null,
+      "sortOrder": 29
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Mojado",
+      "textEmb": "bekea",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bekeamojadoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bekeamojadoem.mp3",
+      "image": null,
+      "sortOrder": 30
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bemaiz",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bemaizes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bemaizem.mp3",
+      "image": null,
+      "sortOrder": 31
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "benekuafiestadelmaiz",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_benekuafiestadelmaizes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_benekuafiestadelmaizem.mp3",
+      "image": null,
+      "sortOrder": 32
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Vela",
+      "textEmb": "bera",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_beravelaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_beravelaem.mp3",
+      "image": null,
+      "sortOrder": 33
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "beroraguagua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_beroraguaguaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_beroraguaguaem.mp3",
+      "image": null,
+      "sortOrder": 34
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "besahundido",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_besahundidoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_besahundidoem.mp3",
+      "image": null,
+      "sortOrder": 35
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Abdomen",
+      "textEmb": "bi",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_biabdomenes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_biabdomenem.mp3",
+      "image": null,
+      "sortOrder": 36
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Gritar",
+      "textEmb": "biai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_biaigritares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_biaigritarem.mp3",
+      "image": null,
+      "sortOrder": 37
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Tatabro",
+      "textEmb": "bidoe",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bidoetatabroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bidoetatabroem.mp3",
+      "image": null,
+      "sortOrder": 38
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bikadespacio",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bikadespacioes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bikadespacioem.mp3",
+      "image": null,
+      "sortOrder": 39
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Descompuesto",
+      "textEmb": "birruuba",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_birruubadescompuestoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_birruubadescompuestoem.mp3",
+      "image": null,
+      "sortOrder": 40
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "biruiladrar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_biruiladrares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_biruiladrarem.mp3",
+      "image": null,
+      "sortOrder": 41
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bistikapequeno",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bistikapequenoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bistikapequenoem.mp3",
+      "image": null,
+      "sortOrder": 42
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bitrulanza",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bitrulanzaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bitrulanzaem.mp3",
+      "image": null,
+      "sortOrder": 43
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Morir",
+      "textEmb": "biui",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_biuimorires.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_biuimorirem.mp3",
+      "image": null,
+      "sortOrder": 44
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bobaeste",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bobaestees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bobaesteem.mp3",
+      "image": null,
+      "sortOrder": 45
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Ser",
+      "textEmb": "boi",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_boiseres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_boiserem.mp3",
+      "image": null,
+      "sortOrder": 46
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bosaichucha",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bosaichuchaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bosaichuchaem.mp3",
+      "image": null,
+      "sortOrder": 47
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bosmaestuvo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bosmaestuvoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bosmaestuvoem.mp3",
+      "image": null,
+      "sortOrder": 48
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "boyaenvueltodemaiz",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_boyaenvueltodemaizes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_boyaenvueltodemaizem.mp3",
+      "image": null,
+      "sortOrder": 49
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Usted",
+      "textEmb": "bu",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_buustedes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_buustedem.mp3",
+      "image": null,
+      "sortOrder": 50
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "buaiquebrar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_buaiquebrares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_buaiquebrarem.mp3",
+      "image": null,
+      "sortOrder": 51
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "budacabello",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_budacabelloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_budacabelloem.mp3",
+      "image": null,
+      "sortOrder": 52
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Escribir",
+      "textEmb": "bui",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_buiescribires.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_buiescribirem.mp3",
+      "image": null,
+      "sortOrder": 53
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "bumaestar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_bumaestares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_bumaestarem.mp3",
+      "image": null,
+      "sortOrder": 54
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "buraienvolver",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_buraienvolveres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_buraienvolverem.mp3",
+      "image": null,
+      "sortOrder": 55
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "burichinches",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_burichincheses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_burichinchesem.mp3",
+      "image": null,
+      "sortOrder": 56
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "busaestomago",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_busaestomagoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_busaestomagoem.mp3",
+      "image": null,
+      "sortOrder": 57
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Dejar",
+      "textEmb": "buui",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_buuidejares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_buuidejarem.mp3",
+      "image": null,
+      "sortOrder": 58
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "buuirajarlena",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_b_buuirajarlenaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_b_buuirajarlenaem.mp3",
+      "image": null,
+      "sortOrder": 59
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "caminaretuayuma",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_caminaretuayumaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_caminaretuayumaem.mp3",
+      "image": null,
+      "sortOrder": 60
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "cantarekariyuma",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_cantarekariyumaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_cantarekariyumaem.mp3",
+      "image": null,
+      "sortOrder": 61
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Tocarmusica",
+      "textEmb": "chaai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chaaitocarmusicaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chaaitocarmusicaem.mp3",
+      "image": null,
+      "sortOrder": 62
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Abuelo",
+      "textEmb": "chacha",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chachaabueloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chachaabueloem.mp3",
+      "image": null,
+      "sortOrder": 63
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "chanauesto",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chanauestoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chanauestoem.mp3",
+      "image": null,
+      "sortOrder": 64
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "chawareporalla",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chawareporallaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chawareporallaem.mp3",
+      "image": null,
+      "sortOrder": 65
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "chayuresuegro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chayuresuegroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chayuresuegroem.mp3",
+      "image": null,
+      "sortOrder": 66
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "chayuresuegro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_chayuresuegroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_chayuresuegroem.mp3",
+      "image": null,
+      "sortOrder": 67
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Llover",
+      "textEmb": "chei",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_cheilloveres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_cheilloverem.mp3",
+      "image": null,
+      "sortOrder": 68
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "chekediminutivoitoita",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chekediminutivoitoitaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chekediminutivoitoitaem.mp3",
+      "image": null,
+      "sortOrder": 69
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Comida",
+      "textEmb": "chiko",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chikocomidaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chikocomidaem.mp3",
+      "image": null,
+      "sortOrder": 70
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "chilalaslolos",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chilalasloloses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chilalaslolosem.mp3",
+      "image": null,
+      "sortOrder": 71
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "chioipelear",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chioipeleares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chioipelearem.mp3",
+      "image": null,
+      "sortOrder": 72
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "chochorrearotos",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chochorrearotoses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chochorrearotosem.mp3",
+      "image": null,
+      "sortOrder": 73
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "choramayorviejo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_choramayorviejoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_choramayorviejoem.mp3",
+      "image": null,
+      "sortOrder": 74
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "choromagrande",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_choromagrandees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_choromagrandeem.mp3",
+      "image": null,
+      "sortOrder": 75
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Cocinar",
+      "textEmb": "chuui",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_ch_chuuicocinares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_ch_chuuicocinarem.mp3",
+      "image": null,
+      "sortOrder": 76
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "comerekyuma",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_comerekyumaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_comerekyumaem.mp3",
+      "image": null,
+      "sortOrder": 77
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Dachi nosotros",
+      "textEmb": "dai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_daidachinosotroses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_daidachinosotrosem.mp3",
+      "image": null,
+      "sortOrder": 78
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "daidar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_daidares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_daidarem.mp3",
+      "image": null,
+      "sortOrder": 79
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "damaserpiente",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_damaserpientees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_damaserpienteem.mp3",
+      "image": null,
+      "sortOrder": 80
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "dapdenlamanana",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_dapdenlamananaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_dapdenlamananaem.mp3",
+      "image": null,
+      "sortOrder": 81
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Ojo",
+      "textEmb": "dau",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_dauojoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_dauojoem.mp3",
+      "image": null,
+      "sortOrder": 82
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Lagrima",
+      "textEmb": "dauba",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_daubalagrimaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_daubalagrimaem.mp3",
+      "image": null,
+      "sortOrder": 83
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Casa",
+      "textEmb": "de",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_decasaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_decasaem.mp3",
+      "image": null,
+      "sortOrder": 84
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "dibeber",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_dibeberes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_dibeberem.mp3",
+      "image": null,
+      "sortOrder": 85
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Goteo",
+      "textEmb": "didi",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_didigoteoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_didigoteoem.mp3",
+      "image": null,
+      "sortOrder": 86
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Dentrodecasa",
+      "textEmb": "diudu",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_diududentrodecasaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_diududentrodecasaem.mp3",
+      "image": null,
+      "sortOrder": 87
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Diferente",
+      "textEmb": "diwara",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_diwaradiferentees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_diwaradiferenteem.mp3",
+      "image": null,
+      "sortOrder": 88
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "dormirekaiyuma",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_dormirekaiyumaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_dormirekaiyumaem.mp3",
+      "image": null,
+      "sortOrder": 89
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "drio",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_drioes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_drioem.mp3",
+      "image": null,
+      "sortOrder": 90
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "drrairegar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_drrairegares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_drrairegarem.mp3",
+      "image": null,
+      "sortOrder": 91
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "dtaavacio",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_dtaavacioes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_dtaavacioem.mp3",
+      "image": null,
+      "sortOrder": 92
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Anzuelo",
+      "textEmb": "dua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_duaanzueloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_duaanzueloem.mp3",
+      "image": null,
+      "sortOrder": 93
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Solo",
+      "textEmb": "duaba",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_duabasoloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_duabasoloem.mp3",
+      "image": null,
+      "sortOrder": 94
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "dumabaston",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_dumabastones.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_dumabastonem.mp3",
+      "image": null,
+      "sortOrder": 95
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "dunisoltero",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_dunisolteroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_dunisolteroem.mp3",
+      "image": null,
+      "sortOrder": 96
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Panela",
+      "textEmb": "duse",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_d_dusepanelaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_d_dusepanelaem.mp3",
+      "image": null,
+      "sortOrder": 97
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Piel",
+      "textEmb": "e",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_epieles.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_epielem.mp3",
+      "image": null,
+      "sortOrder": 98
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ecanasto",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ecanastoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ecanastoem.mp3",
+      "image": null,
+      "sortOrder": 99
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "eeiarrancar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_eeiarrancares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_eeiarrancarem.mp3",
+      "image": null,
+      "sortOrder": 100
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "eiquitar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_eiquitares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_eiquitarem.mp3",
+      "image": null,
+      "sortOrder": 101
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Espalda",
+      "textEmb": "ekar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ekarespaldaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ekarespaldaem.mp3",
+      "image": null,
+      "sortOrder": 102
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "emograjo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_emograjoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_emograjoem.mp3",
+      "image": null,
+      "sortOrder": 103
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "enaisoltar_un_nudo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_enaisoltar_un_nudoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_enaisoltar_un_nudoem.mp3",
+      "image": null,
+      "sortOrder": 104
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "esabudenoche",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_esabudenochees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_esabudenocheem.mp3",
+      "image": null,
+      "sortOrder": 105
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Abrir",
+      "textEmb": "ewai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ewaiabrires.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ewaiabrirem.mp3",
+      "image": null,
+      "sortOrder": 106
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Amanecer",
+      "textEmb": "ewari",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ewariamaneceres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ewariamanecerem.mp3",
+      "image": null,
+      "sortOrder": 107
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Besar",
+      "textEmb": "iai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_iaibesares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_iaibesarem.mp3",
+      "image": null,
+      "sortOrder": 108
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ichurarmadillo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ichurarmadilloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ichurarmadilloem.mp3",
+      "image": null,
+      "sortOrder": 109
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ikiahombro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ikiahombroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ikiahombroem.mp3",
+      "image": null,
+      "sortOrder": 110
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "imamatigre",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_imamatigrees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_imamatigreem.mp3",
+      "image": null,
+      "sortOrder": 111
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ipurestomago",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ipurestomagoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ipurestomagoem.mp3",
+      "image": null,
+      "sortOrder": 112
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "isisiarasquina",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_isisiarasquinaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_isisiarasquinaem.mp3",
+      "image": null,
+      "sortOrder": 113
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "itaboca",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_itabocaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_itabocaem.mp3",
+      "image": null,
+      "sortOrder": 114
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "itualicor",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_itualicores.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_itualicorem.mp3",
+      "image": null,
+      "sortOrder": 115
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "iuienhebrar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_iuienhebrares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_iuienhebrarem.mp3",
+      "image": null,
+      "sortOrder": 116
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Yuca",
+      "textEmb": "iuka",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_iukayucaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_iukayucaem.mp3",
+      "image": null,
+      "sortOrder": 117
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jaiespiritu",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jaiespiritues.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jaiespirituem.mp3",
+      "image": null,
+      "sortOrder": 118
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jajahola",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jajaholaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jajaholaem.mp3",
+      "image": null,
+      "sortOrder": 119
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jamaalladelugar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jamaalladelugares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jamaalladelugarem.mp3",
+      "image": null,
+      "sortOrder": 120
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "japalmasdelasmanos",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_japalmasdelasmanoses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_japalmasdelasmanosem.mp3",
+      "image": null,
+      "sortOrder": 121
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jaraidecir",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jaraidecires.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jaraidecirem.mp3",
+      "image": null,
+      "sortOrder": 122
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Vea",
+      "textEmb": "jari",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jariveaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jariveaem.mp3",
+      "image": null,
+      "sortOrder": 123
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jariiaventajar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jariiaventajares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jariiaventajarem.mp3",
+      "image": null,
+      "sortOrder": 124
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jarilimpiar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jarilimpiares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jarilimpiarem.mp3",
+      "image": null,
+      "sortOrder": 125
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jauirecogeragua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jauirecogeraguaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jauirecogeraguaem.mp3",
+      "image": null,
+      "sortOrder": 126
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jawalleno",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jawallenoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jawallenoem.mp3",
+      "image": null,
+      "sortOrder": 127
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jeachontaduro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jeachontaduroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jeachontaduroem.mp3",
+      "image": null,
+      "sortOrder": 128
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jeaillorar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jeaillorares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jeaillorarem.mp3",
+      "image": null,
+      "sortOrder": 129
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jemedijugar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jemedijugares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jemedijugarem.mp3",
+      "image": null,
+      "sortOrder": 130
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jepaserpienteverrugoso",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jepaserpienteverrugosoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jepaserpienteverrugosoem.mp3",
+      "image": null,
+      "sortOrder": 131
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jeraiclavarconflecha",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jeraiclavarconflechaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jeraiclavarconflechaem.mp3",
+      "image": null,
+      "sortOrder": 132
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jibarimoco",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jibarimocoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jibarimocoem.mp3",
+      "image": null,
+      "sortOrder": 133
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jibusucolibri",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jibusucolibries.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jibusucolibriem.mp3",
+      "image": null,
+      "sortOrder": 134
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jichaicolgar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jichaicolgares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jichaicolgarem.mp3",
+      "image": null,
+      "sortOrder": 135
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jiduibrincar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jiduibrincares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jiduibrincarem.mp3",
+      "image": null,
+      "sortOrder": 136
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jiipaderecho",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jiipaderechoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jiipaderechoem.mp3",
+      "image": null,
+      "sortOrder": 137
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jimaiextraer",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jimaiextraeres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jimaiextraerem.mp3",
+      "image": null,
+      "sortOrder": 138
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jirabahamaca",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jirabahamacaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jirabahamacaem.mp3",
+      "image": null,
+      "sortOrder": 139
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jiraialzar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jiraialzares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jiraialzarem.mp3",
+      "image": null,
+      "sortOrder": 140
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jirruibrincar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_rr_jirruibrincares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_rr_jirruibrincarem.mp3",
+      "image": null,
+      "sortOrder": 141
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jiruiestirar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jiruiestirares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jiruiestirarem.mp3",
+      "image": null,
+      "sortOrder": 142
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Celar",
+      "textEmb": "jiwa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jiwacelares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jiwacelarem.mp3",
+      "image": null,
+      "sortOrder": 143
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jkaiempacar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jkaiempacares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jkaiempacarem.mp3",
+      "image": null,
+      "sortOrder": 144
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jofruta",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jofrutaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jofrutaem.mp3",
+      "image": null,
+      "sortOrder": 145
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "joichuparfruta",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_joichuparfrutaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_joichuparfrutaem.mp3",
+      "image": null,
+      "sortOrder": 146
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jomatodo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jomatodoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jomatodoem.mp3",
+      "image": null,
+      "sortOrder": 147
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jrailavar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jrailavares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jrailavarem.mp3",
+      "image": null,
+      "sortOrder": 148
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jrbejuco",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jrbejucoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jrbejucoem.mp3",
+      "image": null,
+      "sortOrder": 149
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jserpienteboa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jserpienteboaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jserpienteboaem.mp3",
+      "image": null,
+      "sortOrder": 150
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "juamano",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_juamanoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_juamanoem.mp3",
+      "image": null,
+      "sortOrder": 151
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jugarejemedyuma",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_jugarejemedyumaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_jugarejemedyumaem.mp3",
+      "image": null,
+      "sortOrder": 152
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "juicolocarropa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_juicolocarropaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_juicolocarropaem.mp3",
+      "image": null,
+      "sortOrder": 153
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "juiservirliquido",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_juiservirliquidoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_juiservirliquidoem.mp3",
+      "image": null,
+      "sortOrder": 154
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jujuperroorejon",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jujuperroorejones.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jujuperroorejonem.mp3",
+      "image": null,
+      "sortOrder": 155
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jukaiamarar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jukaiamarares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jukaiamararem.mp3",
+      "image": null,
+      "sortOrder": 156
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "juneotro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_juneotroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_juneotroem.mp3",
+      "image": null,
+      "sortOrder": 157
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jupcorroncho",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jupcorronchoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jupcorronchoem.mp3",
+      "image": null,
+      "sortOrder": 158
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Buscar",
+      "textEmb": "jurui",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_juruibuscares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_juruibuscarem.mp3",
+      "image": null,
+      "sortOrder": 159
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jurupie",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jurupiees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jurupieem.mp3",
+      "image": null,
+      "sortOrder": 160
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jusenos",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jusenoses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jusenosem.mp3",
+      "image": null,
+      "sortOrder": 161
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "jwaraosoperezoso",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_j_jwaraosoperezosoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_j_jwaraosoperezosoem.mp3",
+      "image": null,
+      "sortOrder": 162
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Frijol",
+      "textEmb": "ka",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kafrijoles.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kafrijolem.mp3",
+      "image": null,
+      "sortOrder": 163
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Cuerpo",
+      "textEmb": "kakua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kakuacuerpoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kakuacuerpoem.mp3",
+      "image": null,
+      "sortOrder": 164
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kamoisonar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kamoisonares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kamoisonarem.mp3",
+      "image": null,
+      "sortOrder": 165
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kapuriahombreblanco",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kapuriahombreblancoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kapuriahombreblancoem.mp3",
+      "image": null,
+      "sortOrder": 166
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Saber",
+      "textEmb": "kawai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kawaisaberes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kawaisaberem.mp3",
+      "image": null,
+      "sortOrder": 167
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kebrcucaracha",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kebrcucarachaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kebrcucarachaem.mp3",
+      "image": null,
+      "sortOrder": 168
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "keramelengua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_keramelenguaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_keramelenguaem.mp3",
+      "image": null,
+      "sortOrder": 169
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kerawareabonitoa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kerawareabonitoaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kerawareabonitoaem.mp3",
+      "image": null,
+      "sortOrder": 170
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kevagina",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kevaginaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kevaginaem.mp3",
+      "image": null,
+      "sortOrder": 171
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Gusanodemosca",
+      "textEmb": "ki",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kigusanodemoscaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kigusanodemoscaem.mp3",
+      "image": null,
+      "sortOrder": 172
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kicomer",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kicomeres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kicomerem.mp3",
+      "image": null,
+      "sortOrder": 173
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kimaesposoa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kimaesposoaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kimaesposoaem.mp3",
+      "image": null,
+      "sortOrder": 174
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kimarecuatro4",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kimarecuatro4es.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kimarecuatro4em.mp3",
+      "image": null,
+      "sortOrder": 175
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Atardecer",
+      "textEmb": "kiui",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kiuiatardeceres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kiuiatardecerem.mp3",
+      "image": null,
+      "sortOrder": 176
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Carne",
+      "textEmb": "kiuru",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kiurucarnees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kiurucarneem.mp3",
+      "image": null,
+      "sortOrder": 177
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Fiebre",
+      "textEmb": "kua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kuafiebrees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kuafiebreem.mp3",
+      "image": null,
+      "sortOrder": 178
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kuadulce",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kuadulcees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kuadulceem.mp3",
+      "image": null,
+      "sortOrder": 179
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Amarillo",
+      "textEmb": "kuaraa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kuaraaamarilloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kuaraaamarilloem.mp3",
+      "image": null,
+      "sortOrder": 180
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kuiibanar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kuiibanares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kuiibanarem.mp3",
+      "image": null,
+      "sortOrder": 181
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kumuaombligo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kumuaombligoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kumuaombligoem.mp3",
+      "image": null,
+      "sortOrder": 182
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kunariz",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kunarizes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kunarizem.mp3",
+      "image": null,
+      "sortOrder": 183
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Conejo",
+      "textEmb": "kurijia",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kurijiaconejoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kurijiaconejoem.mp3",
+      "image": null,
+      "sortOrder": 184
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Cuchara",
+      "textEmb": "kusar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kusarcucharaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kusarcucharaem.mp3",
+      "image": null,
+      "sortOrder": 185
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "kwaraatarde",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_k_kwaraatardees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_k_kwaraatardeem.mp3",
+      "image": null,
+      "sortOrder": 186
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "machiustedes",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_machiustedeses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_machiustedesem.mp3",
+      "image": null,
+      "sortOrder": 187
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "maerasi",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_maerasies.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_maerasiem.mp3",
+      "image": null,
+      "sortOrder": 188
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "makaaasi",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_makaaasies.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_makaaasiem.mp3",
+      "image": null,
+      "sortOrder": 189
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mauchamas",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mauchamases.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mauchamasem.mp3",
+      "image": null,
+      "sortOrder": 190
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "maudy",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_maudyes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_maudyem.mp3",
+      "image": null,
+      "sortOrder": 191
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mechiagrande",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mechiagrandees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mechiagrandeem.mp3",
+      "image": null,
+      "sortOrder": 192
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mepene",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mepenees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mepeneem.mp3",
+      "image": null,
+      "sortOrder": 193
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "meraiesconder",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_meraiesconderes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_meraiesconderem.mp3",
+      "image": null,
+      "sortOrder": 194
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "meserahabil",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_meserahabiles.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_meserahabilem.mp3",
+      "image": null,
+      "sortOrder": 195
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "miadaafeoa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_miadaafeoaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_miadaafeoaem.mp3",
+      "image": null,
+      "sortOrder": 196
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "michigato",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_michigatoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_michigatoem.mp3",
+      "image": null,
+      "sortOrder": 197
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "miitragar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_miitragares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_miitragarem.mp3",
+      "image": null,
+      "sortOrder": 198
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mikiamal_olor",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mikiamal_olores.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mikiamal_olorem.mp3",
+      "image": null,
+      "sortOrder": 199
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mimichiaque_miedo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mimichiaque_miedoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mimichiaque_miedoem.mp3",
+      "image": null,
+      "sortOrder": 200
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mioipelear",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mioipeleares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mioipelearem.mp3",
+      "image": null,
+      "sortOrder": 201
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "miosiabravoa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_miosiabravoaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_miosiabravoaem.mp3",
+      "image": null,
+      "sortOrder": 202
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mipitaabonitoa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mipitaabonitoaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mipitaabonitoaem.mp3",
+      "image": null,
+      "sortOrder": 203
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "misiarasquina",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_misiarasquinaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_misiarasquinaem.mp3",
+      "image": null,
+      "sortOrder": 204
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mokarapiedra",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mokarapiedraes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mokarapiedraem.mp3",
+      "image": null,
+      "sortOrder": 205
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mokitalombriz",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mokitalombrizes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mokitalombrizem.mp3",
+      "image": null,
+      "sortOrder": 206
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "moniaharina",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_moniaharinaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_moniaharinaem.mp3",
+      "image": null,
+      "sortOrder": 207
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "muilarva",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_muilarvaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_muilarvaem.mp3",
+      "image": null,
+      "sortOrder": 208
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mukerahombre",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mukerahombrees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mukerahombreem.mp3",
+      "image": null,
+      "sortOrder": 209
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "mumuriperro_monte",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_mumuriperro_montees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_mumuriperro_monteem.mp3",
+      "image": null,
+      "sortOrder": 210
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "muracaballo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_muracaballoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_muracaballoem.mp3",
+      "image": null,
+      "sortOrder": 211
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "muyo_mi",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_m_muyo_mies.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_m_muyo_miem.mp3",
+      "image": null,
+      "sortOrder": 212
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "naadelante",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_naadelantees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_naadelanteem.mp3",
+      "image": null,
+      "sortOrder": 213
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "narihumo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_narihumoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_narihumoem.mp3",
+      "image": null,
+      "sortOrder": 214
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "nauestoa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_nauestoaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_nauestoaem.mp3",
+      "image": null,
+      "sortOrder": 215
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "nawemadre",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_nawemadrees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_nawemadreem.mp3",
+      "image": null,
+      "sortOrder": 216
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "nekmachete",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_nekmachetees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_nekmacheteem.mp3",
+      "image": null,
+      "sortOrder": 217
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "neoro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_neoroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_neoroem.mp3",
+      "image": null,
+      "sortOrder": 218
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "nernegro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_nernegroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_nernegroem.mp3",
+      "image": null,
+      "sortOrder": 219
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "niduravispa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_niduravispaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_niduravispaem.mp3",
+      "image": null,
+      "sortOrder": 220
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "niufamiliar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_niufamiliares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_niufamiliarem.mp3",
+      "image": null,
+      "sortOrder": 221
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "nomatriste_o_aburrido",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_nomatriste_o_aburridoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_nomatriste_o_aburridoem.mp3",
+      "image": null,
+      "sortOrder": 222
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "numanana",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_numananaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_numananaem.mp3",
+      "image": null,
+      "sortOrder": 223
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "nunupasado_manana",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_n_nunupasado_mananaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_n_nunupasado_mananaem.mp3",
+      "image": null,
+      "sortOrder": 224
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Sangre",
+      "textEmb": "oa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_oasangrees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_oasangreem.mp3",
+      "image": null,
+      "sortOrder": 225
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "obeatres",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_obeatreses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_obeatresem.mp3",
+      "image": null,
+      "sortOrder": 226
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ocamino",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ocaminoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ocaminoem.mp3",
+      "image": null,
+      "sortOrder": 227
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "odarrodilla",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_odarrodillaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_odarrodillaem.mp3",
+      "image": null,
+      "sortOrder": 228
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Comadreja",
+      "textEmb": "oe",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_oecomadrejaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_oecomadrejaem.mp3",
+      "image": null,
+      "sortOrder": 229
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "okacrudo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_okacrudoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_okacrudoem.mp3",
+      "image": null,
+      "sortOrder": 230
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "okamacollar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_okamacollares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_okamacollarem.mp3",
+      "image": null,
+      "sortOrder": 231
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "okidufondo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_okidufondoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_okidufondoem.mp3",
+      "image": null,
+      "sortOrder": 232
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "opoaiguana",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_opoaiguanaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_opoaiguanaem.mp3",
+      "image": null,
+      "sortOrder": 233
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ostacuello",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ostacuelloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ostacuelloem.mp3",
+      "image": null,
+      "sortOrder": 234
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pacultivo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pacultivoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pacultivoem.mp3",
+      "image": null,
+      "sortOrder": 235
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "padaplatano",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_padaplatanoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_padaplatanoem.mp3",
+      "image": null,
+      "sortOrder": 236
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "paimacolornegro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_paimacolornegroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_paimacolornegroem.mp3",
+      "image": null,
+      "sortOrder": 237
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "paipintar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_paipintares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_paipintarem.mp3",
+      "image": null,
+      "sortOrder": 238
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Vaca",
+      "textEmb": "paka",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pakavacaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pakavacaem.mp3",
+      "image": null,
+      "sortOrder": 239
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pakoresuegra",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pakoresuegraes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pakoresuegraem.mp3",
+      "image": null,
+      "sortOrder": 240
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "parasapotrero",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_parasapotreroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_parasapotreroem.mp3",
+      "image": null,
+      "sortOrder": 241
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Plato",
+      "textEmb": "paratu",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_paratuplatoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_paratuplatoem.mp3",
+      "image": null,
+      "sortOrder": 242
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "paruropa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_paruropaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_paruropaem.mp3",
+      "image": null,
+      "sortOrder": 243
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Pato",
+      "textEmb": "patu",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_patupatoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_patupatoem.mp3",
+      "image": null,
+      "sortOrder": 244
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pawaescopeta",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pawaescopetaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pawaescopetaem.mp3",
+      "image": null,
+      "sortOrder": 245
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pcuscus",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pcuscuses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pcuscusem.mp3",
+      "image": null,
+      "sortOrder": 246
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Delgado",
+      "textEmb": "piichia",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_piichiadelgadoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_piichiadelgadoem.mp3",
+      "image": null,
+      "sortOrder": 247
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pinaaji",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pinaajies.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pinaajiem.mp3",
+      "image": null,
+      "sortOrder": 248
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pinasratonpequeno",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pinasratonpequenoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pinasratonpequenoem.mp3",
+      "image": null,
+      "sortOrder": 249
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pirecoger",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pirecogeres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pirecogerem.mp3",
+      "image": null,
+      "sortOrder": 250
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pisiiuna",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pisiiunaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pisiiunaem.mp3",
+      "image": null,
+      "sortOrder": 251
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "piumabuenolor",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_piumabuenolores.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_piumabuenolorem.mp3",
+      "image": null,
+      "sortOrder": 252
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pkayucablandita",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pkayucablanditaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pkayucablanditaem.mp3",
+      "image": null,
+      "sortOrder": 253
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ppmachina",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_ppmachinaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_ppmachinaem.mp3",
+      "image": null,
+      "sortOrder": 254
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "praiasustar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_praiasustares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_praiasustarem.mp3",
+      "image": null,
+      "sortOrder": 255
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pratuivoltear",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pratuivolteares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pratuivoltearem.mp3",
+      "image": null,
+      "sortOrder": 256
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "puaiventear",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_puaiventeares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_puaiventearem.mp3",
+      "image": null,
+      "sortOrder": 257
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "puaviento",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_puavientoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_puavientoem.mp3",
+      "image": null,
+      "sortOrder": 258
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "pureacolorrojo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pureacolorrojoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pureacolorrojoem.mp3",
+      "image": null,
+      "sortOrder": 259
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "purijoguayaba",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_purijoguayabaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_purijoguayabaem.mp3",
+      "image": null,
+      "sortOrder": 260
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "purruarapulga",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_purruarapulgaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_purruarapulgaem.mp3",
+      "image": null,
+      "sortOrder": 261
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Caracoldemar",
+      "textEmb": "pusa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pusacaracoldemares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pusacaracoldemarem.mp3",
+      "image": null,
+      "sortOrder": 262
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Colorbrillante",
+      "textEmb": "pusterrea",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_pusterreacolorbrillantees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_pusterreacolorbrillanteem.mp3",
+      "image": null,
+      "sortOrder": 263
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "puuadolor",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_p_puuadolores.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_p_puuadolorem.mp3",
+      "image": null,
+      "sortOrder": 264
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Grasadeanimal",
+      "textEmb": "ra",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_r_ragrasadeanimales.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_r_ragrasadeanimalem.mp3",
+      "image": null,
+      "sortOrder": 265
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "reireuiyuma",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_reireuiyumaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_reireuiyumaem.mp3",
+      "image": null,
+      "sortOrder": 266
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Territorio",
+      "textEmb": "rua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_r_ruaterritorioes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_r_ruaterritorioem.mp3",
+      "image": null,
+      "sortOrder": 267
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "rucola",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_r_rucolaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_r_rucolaem.mp3",
+      "image": null,
+      "sortOrder": 268
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ruilanzarunpuno",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_r_ruilanzarunpunoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_r_ruilanzarunpunoem.mp3",
+      "image": null,
+      "sortOrder": 269
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sacomo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sacomoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sacomoem.mp3",
+      "image": null,
+      "sortOrder": 270
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "saicolar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_saicolares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_saicolarem.mp3",
+      "image": null,
+      "sortOrder": 271
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Como",
+      "textEmb": "saka",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sakacomoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sakacomoem.mp3",
+      "image": null,
+      "sortOrder": 272
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sakaeraporque",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sakaeraporquees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sakaeraporqueem.mp3",
+      "image": null,
+      "sortOrder": 273
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "samadonde",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_samadondees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_samadondeem.mp3",
+      "image": null,
+      "sortOrder": 274
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sapicante",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sapicantees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sapicanteem.mp3",
+      "image": null,
+      "sortOrder": 275
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sasaaque_le_paso",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sasaaque_le_pasoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sasaaque_le_pasoem.mp3",
+      "image": null,
+      "sortOrder": 276
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sautasa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sautasaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sautasaem.mp3",
+      "image": null,
+      "sortOrder": 277
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "senealago",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_senealagoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_senealagoem.mp3",
+      "image": null,
+      "sortOrder": 278
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "seneilamer",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_seneilameres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_seneilamerem.mp3",
+      "image": null,
+      "sortOrder": 279
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "siburikahongo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_siburikahongoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_siburikahongoem.mp3",
+      "image": null,
+      "sortOrder": 280
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "siidar_un_golpe",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_siidar_un_golpees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_siidar_un_golpeem.mp3",
+      "image": null,
+      "sortOrder": 281
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sijensancudo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sijensancudoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sijensancudoem.mp3",
+      "image": null,
+      "sortOrder": 282
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "simiagorgojo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_simiagorgojoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_simiagorgojoem.mp3",
+      "image": null,
+      "sortOrder": 283
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sinacerdo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sinacerdoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sinacerdoem.mp3",
+      "image": null,
+      "sortOrder": 284
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sirguadua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sirguaduaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sirguaduaem.mp3",
+      "image": null,
+      "sortOrder": 285
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Hierva",
+      "textEmb": "sirua",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_siruahiervaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_siruahiervaem.mp3",
+      "image": null,
+      "sortOrder": 286
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Grillo",
+      "textEmb": "sisi",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sisigrilloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sisigrilloem.mp3",
+      "image": null,
+      "sortOrder": 287
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sisuadolor_del_cuerpo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sisuadolor_del_cuerpoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sisuadolor_del_cuerpoem.mp3",
+      "image": null,
+      "sortOrder": 288
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "siuirecostar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_siuirecostares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_siuirecostarem.mp3",
+      "image": null,
+      "sortOrder": 289
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Orin",
+      "textEmb": "siwa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_siwaorines.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_siwaorinem.mp3",
+      "image": null,
+      "sortOrder": 290
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "skacangrejo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_skacangrejoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_skacangrejoem.mp3",
+      "image": null,
+      "sortOrder": 291
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "socorazon",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_socorazones.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_socorazonem.mp3",
+      "image": null,
+      "sortOrder": 292
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sonarekamoyuma",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_y_sonarekamoyumaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_y_sonarekamoyumaem.mp3",
+      "image": null,
+      "sortOrder": 293
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sosocana",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sosocanaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sosocanaem.mp3",
+      "image": null,
+      "sortOrder": 294
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "staamentira",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_staamentiraes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_staamentiraem.mp3",
+      "image": null,
+      "sortOrder": 295
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Chuzar",
+      "textEmb": "sui",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_suichuzares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_suichuzarem.mp3",
+      "image": null,
+      "sortOrder": 296
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "sumanteca",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_sumantecaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_sumantecaem.mp3",
+      "image": null,
+      "sortOrder": 297
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "surenabobo_a",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_surenabobo_aes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_surenabobo_aem.mp3",
+      "image": null,
+      "sortOrder": 298
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Gusano",
+      "textEmb": "surra",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_rr_surragusanoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_rr_surragusanoem.mp3",
+      "image": null,
+      "sortOrder": 299
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Gusano",
+      "textEmb": "surra",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_surragusanoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_surragusanoem.mp3",
+      "image": null,
+      "sortOrder": 300
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "susumacusumbo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_s_susumacusumboes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_s_susumacusumboem.mp3",
+      "image": null,
+      "sortOrder": 301
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "takutabaco",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_takutabacoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_takutabacoem.mp3",
+      "image": null,
+      "sortOrder": 302
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tamaespeso",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tamaespesoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tamaespesoem.mp3",
+      "image": null,
+      "sortOrder": 303
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tasabaleta",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tasabaletaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tasabaletaem.mp3",
+      "image": null,
+      "sortOrder": 304
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tasal",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tasales.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tasalem.mp3",
+      "image": null,
+      "sortOrder": 305
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tasemilla",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tasemillaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tasemillaem.mp3",
+      "image": null,
+      "sortOrder": 306
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tataabuela_o",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tataabuela_oes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tataabuela_oem.mp3",
+      "image": null,
+      "sortOrder": 307
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tawaumarada",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tawaumaradaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tawaumaradaem.mp3",
+      "image": null,
+      "sortOrder": 308
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "teiarar_con_azadon",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_teiarar_con_azadones.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_teiarar_con_azadonem.mp3",
+      "image": null,
+      "sortOrder": 309
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tiestallar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tiestallares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tiestallarem.mp3",
+      "image": null,
+      "sortOrder": 310
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tiumialibelula",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tiumialibelulaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tiumialibelulaem.mp3",
+      "image": null,
+      "sortOrder": 311
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Cortar",
+      "textEmb": "toi",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_toicortares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_toicortarem.mp3",
+      "image": null,
+      "sortOrder": 312
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "traidesbaratar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_traidesbaratares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_traidesbaratarem.mp3",
+      "image": null,
+      "sortOrder": 313
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "trrablanco",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_trrablancoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_trrablancoem.mp3",
+      "image": null,
+      "sortOrder": 314
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tuaicaminar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tuaicaminares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tuaicaminarem.mp3",
+      "image": null,
+      "sortOrder": 315
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tubulena",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tubulenaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tubulenaem.mp3",
+      "image": null,
+      "sortOrder": 316
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tumacharco",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tumacharcoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tumacharcoem.mp3",
+      "image": null,
+      "sortOrder": 317
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tupiojo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tupiojoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tupiojoem.mp3",
+      "image": null,
+      "sortOrder": 318
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "tuuicortar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_t_tuuicortares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_t_tuuicortarem.mp3",
+      "image": null,
+      "sortOrder": 319
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "uaienterrar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_uaienterrares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_uaienterrarem.mp3",
+      "image": null,
+      "sortOrder": 320
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "ucantaro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_ucantaroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_ucantaroem.mp3",
+      "image": null,
+      "sortOrder": 321
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "uchvenga",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_uchvengaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_uchvengaem.mp3",
+      "image": null,
+      "sortOrder": 322
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "uioler",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_uioleres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_uiolerem.mp3",
+      "image": null,
+      "sortOrder": 323
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "umadasol",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_umadasoles.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_umadasolem.mp3",
+      "image": null,
+      "sortOrder": 324
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Paloma",
+      "textEmb": "urima",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_urimapalomaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_urimapalomaem.mp3",
+      "image": null,
+      "sortOrder": 325
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "uritunas",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_uritunases.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_uritunasem.mp3",
+      "image": null,
+      "sortOrder": 326
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "uruivenir",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_uruivenires.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_uruivenirem.mp3",
+      "image": null,
+      "sortOrder": 327
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "usaperro",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_usaperroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_usaperroem.mp3",
+      "image": null,
+      "sortOrder": 328
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "usiamal_olor",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_usiamal_olores.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_usiamal_olorem.mp3",
+      "image": null,
+      "sortOrder": 329
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "utenga",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_utengaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_utengaem.mp3",
+      "image": null,
+      "sortOrder": 330
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "uuinadar",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_uuinadares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_uuinadarem.mp3",
+      "image": null,
+      "sortOrder": 331
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "uuireir",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_uuireires.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_uuireirem.mp3",
+      "image": null,
+      "sortOrder": 332
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "uuritigrillo",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_vocales_uuritigrilloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_vocales_uuritigrilloem.mp3",
+      "image": null,
+      "sortOrder": 333
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Hijo",
+      "textEmb": "war",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_w_warhijoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_w_warhijoem.mp3",
+      "image": null,
+      "sortOrder": 334
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Maduro",
+      "textEmb": "waraa",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_w_waraamaduroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_w_waraamaduroem.mp3",
+      "image": null,
+      "sortOrder": 335
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Tocar",
+      "textEmb": "waui",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_w_wauitocares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_w_wauitocarem.mp3",
+      "image": null,
+      "sortOrder": 336
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "wawabebe",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_w_wawabebees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_w_wawabebeem.mp3",
+      "image": null,
+      "sortOrder": 337
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Enloquecer",
+      "textEmb": "wawai",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_w_wawaienloqueceres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_w_wawaienloquecerem.mp3",
+      "image": null,
+      "sortOrder": 338
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "",
+      "textEmb": "weramujer",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_w_weramujeres.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_w_weramujerem.mp3",
+      "image": null,
+      "sortOrder": 339
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Pedir",
+      "textEmb": "widii",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_w_widiipedires.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_w_widiipedirem.mp3",
+      "image": null,
+      "sortOrder": 340
+    },
+    {
+      "categoryKey": "alfabeto",
+      "textEs": "Mesclar",
+      "textEmb": "wii",
+      "audioEs": "dictionary/audio/assets_audios_alfabeto_w_wiimesclares.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_alfabeto_w_wiimesclarem.mp3",
+      "image": null,
+      "sortOrder": 341
+    },
+    {
+      "categoryKey": "naturaleza",
+      "textEs": "Agua",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_aguaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_aguaem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_agua.png",
+      "sortOrder": 0
+    },
+    {
+      "categoryKey": "naturaleza",
+      "textEs": "Aire",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_airees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_aireem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_aire.png",
+      "sortOrder": 1
+    },
+    {
+      "categoryKey": "colores",
+      "textEs": "Amarillo",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_amarilloes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_amarilloem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_amarillo.png",
+      "sortOrder": 0
+    },
+    {
+      "categoryKey": "colores",
+      "textEs": "Blanco",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_blancoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_blancoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_blanco.png",
+      "sortOrder": 1
+    },
+    {
+      "categoryKey": "objetos",
+      "textEs": "Camino",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_caminoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_caminoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_camino.png",
+      "sortOrder": 0
+    },
+    {
+      "categoryKey": "objetos",
+      "textEs": "Casa",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_casaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_casaem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_casa.png",
+      "sortOrder": 1
+    },
+    {
+      "categoryKey": "animales",
+      "textEs": "Cerdo",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_cerdoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_cerdoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_cerdo.png",
+      "sortOrder": 0
+    },
+    {
+      "categoryKey": "numeros",
+      "textEs": "Cinco",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_cincoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_cincoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_cinco.png",
+      "sortOrder": 0
+    },
+    {
+      "categoryKey": "animales",
+      "textEs": "Conejo",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_conejoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_conejoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_conejo.png",
+      "sortOrder": 1
+    },
+    {
+      "categoryKey": "numeros",
+      "textEs": "Cuatro",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_cuatroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_cuatroem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_cuatro.png",
+      "sortOrder": 1
+    },
+    {
+      "categoryKey": "numeros",
+      "textEs": "Dos",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_doses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_dosem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_dos.png",
+      "sortOrder": 2
+    },
+    {
+      "categoryKey": "naturaleza",
+      "textEs": "Fuego",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_fuegoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_fuegoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_fuego.png",
+      "sortOrder": 2
+    },
+    {
+      "categoryKey": "animales",
+      "textEs": "Gallina",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_gallinaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_gallinaem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_gallina.png",
+      "sortOrder": 2
+    },
+    {
+      "categoryKey": "animales",
+      "textEs": "Gato",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_gatoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_gatoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_gato.png",
+      "sortOrder": 3
+    },
+    {
+      "categoryKey": "familia",
+      "textEs": "Hermana",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_hermanaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_hermanaem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_hermana.png",
+      "sortOrder": 0
+    },
+    {
+      "categoryKey": "familia",
+      "textEs": "Hermano",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_hermanoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_hermanoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_hermano.png",
+      "sortOrder": 1
+    },
+    {
+      "categoryKey": "familia",
+      "textEs": "Hija",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_hijaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_hijaem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_hija.png",
+      "sortOrder": 2
+    },
+    {
+      "categoryKey": "familia",
+      "textEs": "Hijo",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_hijoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_hijoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_hijo.png",
+      "sortOrder": 3
+    },
+    {
+      "categoryKey": "objetos",
+      "textEs": "Leña",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_lenaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_lenaem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_lena.png",
+      "sortOrder": 2
+    },
+    {
+      "categoryKey": "familia",
+      "textEs": "Mamá",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_mamaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_mamaem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_mama.png",
+      "sortOrder": 4
+    },
+    {
+      "categoryKey": "colores",
+      "textEs": "Negro",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_negroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_negroem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_negro.png",
+      "sortOrder": 2
+    },
+    {
+      "categoryKey": "familia",
+      "textEs": "Papá",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_papaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_papaem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_papa.png",
+      "sortOrder": 5
+    },
+    {
+      "categoryKey": "animales",
+      "textEs": "Perro",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_perroes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_perroem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_perro.png",
+      "sortOrder": 4
+    },
+    {
+      "categoryKey": "naturaleza",
+      "textEs": "Piedra",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_piedraes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_piedraem.mp3",
+      "image": null,
+      "sortOrder": 3
+    },
+    {
+      "categoryKey": "colores",
+      "textEs": "Rojo",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_rojoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_rojoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_rojo.png",
+      "sortOrder": 3
+    },
+    {
+      "categoryKey": "objetos",
+      "textEs": "Silla",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_sillaes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_sillaem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_silla.png",
+      "sortOrder": 3
+    },
+    {
+      "categoryKey": "naturaleza",
+      "textEs": "Sol",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_soles.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_solem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_sol.png",
+      "sortOrder": 4
+    },
+    {
+      "categoryKey": "naturaleza",
+      "textEs": "Tierra",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_tierraes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_tierraem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_tierra.png",
+      "sortOrder": 5
+    },
+    {
+      "categoryKey": "numeros",
+      "textEs": "Tres",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_treses.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_tresem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_tres.png",
+      "sortOrder": 3
+    },
+    {
+      "categoryKey": "numeros",
+      "textEs": "Uno",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_unoes.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_unoem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_uno.png",
+      "sortOrder": 4
+    },
+    {
+      "categoryKey": "colores",
+      "textEs": "Verde",
+      "textEmb": "",
+      "audioEs": "dictionary/audio/assets_audios_diccionario_verdees.mp3",
+      "audioEmb": "dictionary/audio/assets_audios_diccionario_verdeem.mp3",
+      "image": "dictionary/images/assets_images_diccionario_verde.png",
+      "sortOrder": 4
+    }
+  ]
+}
