@@ -10,6 +10,51 @@ servidor y Google Drive.
 
 ---
 
+## Ejecución del proyecto
+
+### 1. Instalar dependencias
+
+**Backend**
+
+```bash
+cd backend
+npm install
+```
+
+**Frontend**
+
+```bash
+cd ../frontend
+npm install
+```
+
+### 2. Levantar los servicios con Docker
+
+```bash
+cd ../deploy
+docker compose up -d
+```
+
+### 3. Configurar las variables de entorno
+
+Crear un archivo `.env` tanto en la carpeta `backend` como en `frontend` con las variables de entorno correspondientes.
+
+### 4. Ejecutar el backend
+
+```bash
+cd ../backend
+npm run start:dev
+```
+
+### 5. Ejecutar el frontend
+
+```bash
+cd ../frontend
+npm run dev
+```
+
+---
+
 ## Estado del proyecto
 
 | Fase | Estado |
